@@ -79,19 +79,19 @@ The project uses seven related data tables:
 
 ## 📈 Dashboard Overview
 
-### 1. Executive Overview
+### 1. Executive Overview(01_Executive_Overview.jpg)
 
 Provides a comprehensive overview of order volume, cancellation rates, order value, successful reassignments and transportation savings.
 
-### 2. Cancellation Analysis
+### 2. Cancellation Analysis(02_Cancellation_Analysis.jpg)
 
 Analyzes cancellation reasons, product categories, cancellation stages and monthly cancellation trends.
 
-### 3. Transportation Savings & Order Reassignment
+### 3. Transportation Savings & Order Reassignment(03_Order_Reassignment.jpg)
 
 Evaluates reassignment performance, transportation cost savings, distance savings and delivery days saved across product categories.
 
-### 4. Delivery Performance
+### 4. Delivery Performance(04_Delivery_Performance.jpg)
 
 Monitors delivery status, hub-level transportation performance, distance travelled and monthly delivery trends.
 
